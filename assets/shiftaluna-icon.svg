@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Shiftaluna — Shift Blocks</title>
+  <desc id="description">A white calendar with four shifts and a crescent on the night shift.</desc>
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#526AD5"/>
+      <stop offset="1" stop-color="#9650DE"/>
+    </linearGradient>
+  </defs>
+  <rect id="background" width="128" height="128" fill="#071B22"/>
+  <g id="foreground">
+    <g id="calendar" fill="none" stroke="#F3FBF9" stroke-width="8" stroke-linecap="round">
+      <rect x="20" y="27" width="88" height="79" rx="14"/>
+      <path d="M20 46H108 M42 20V34 M86 20V34"/>
+    </g>
+    <g id="shifts">
+      <rect x="29" y="56" width="41" height="16" rx="5.5" fill="#20D9A2"/>
+      <rect x="75" y="56" width="24" height="16" rx="5.5" fill="#48ACED"/>
+      <rect x="29" y="77" width="24" height="16" rx="5.5" fill="#48ACED"/>
+      <rect x="58" y="77" width="41" height="16" rx="5.5" fill="url(#aurora)"/>
+      <path id="moon" fill="white" d="M86 78.9A6.2 6.2 0 1 0 92.1 86.8A5.15 5.15 0 0 1 86 78.9Z"/>
+    </g>
+  </g>
+</svg>
